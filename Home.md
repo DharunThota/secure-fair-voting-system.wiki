@@ -1,3 +1,5 @@
+# API Documentation
+
 ## Endpoints
 
 ### 1. User Login
